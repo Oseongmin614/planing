@@ -1,0 +1,3333 @@
+{
+ "updated": "2026-12-10",
+ "days": {
+  "2026-12-10": [
+   {
+    "id": "2026-12-10-study",
+    "cat": "study",
+    "title": "공부 — 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": true,
+    "detail": "study-s1-first"
+   },
+   {
+    "id": "2026-12-10-life",
+    "cat": "life",
+    "title": "저녁 데이트",
+    "must": false
+   }
+  ],
+  "2026-12-11": [
+   {
+    "id": "2026-12-11-study",
+    "cat": "study",
+    "title": "공부 — 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s1-am-1"
+   },
+   {
+    "id": "2026-12-11-life",
+    "cat": "life",
+    "title": "마지막 출근",
+    "time": "09:00",
+    "end": "18:00",
+    "must": false
+   },
+   {
+    "id": "2026-12-11-life-3",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   },
+   {
+    "id": "2026-12-11-life-2",
+    "cat": "life",
+    "title": "퇴사 서류 — 원천징수영수증·경력증명서 받기, 퇴직금 확인",
+    "must": true
+   }
+  ],
+  "2026-12-12": [
+   {
+    "id": "2026-12-12-run",
+    "cat": "run",
+    "title": "조깅 30분",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-jog-30"
+   },
+   {
+    "id": "2026-12-12-gym",
+    "cat": "gym",
+    "title": "헬스 — 상체 회복",
+    "must": false,
+    "detail": "gym-recovery-A",
+    "tentative": true
+   },
+   {
+    "id": "2026-12-12-study",
+    "cat": "study",
+    "title": "공부 — 1시간 (보너스)",
+    "must": false,
+    "detail": "study-s1-am-2"
+   },
+   {
+    "id": "2026-12-12-life",
+    "cat": "life",
+    "title": "자봉모임",
+    "must": false
+   },
+   {
+    "id": "2026-12-12-life-2",
+    "cat": "life",
+    "title": "청모",
+    "must": false
+   }
+  ],
+  "2026-12-13": [
+   {
+    "id": "2026-12-13-life",
+    "cat": "life",
+    "title": "일본 여행 출발",
+    "must": false
+   }
+  ],
+  "2026-12-14": [
+   {
+    "id": "2026-12-14-life",
+    "cat": "life",
+    "title": "일본 여행",
+    "must": false
+   }
+  ],
+  "2026-12-15": [
+   {
+    "id": "2026-12-15-gym",
+    "cat": "gym",
+    "title": "헬스 — 숙소 맨몸 10분",
+    "must": false,
+    "detail": "gym-travel-bw",
+    "tentative": true
+   },
+   {
+    "id": "2026-12-15-life",
+    "cat": "life",
+    "title": "일본 여행",
+    "must": false
+   }
+  ],
+  "2026-12-16": [
+   {
+    "id": "2026-12-16-life",
+    "cat": "life",
+    "title": "일본 여행",
+    "must": false
+   }
+  ],
+  "2026-12-17": [
+   {
+    "id": "2026-12-17-life",
+    "cat": "life",
+    "title": "일본 여행 귀국",
+    "must": false
+   }
+  ],
+  "2026-12-18": [
+   {
+    "id": "2026-12-18-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-s1-theory-1"
+   },
+   {
+    "id": "2026-12-18-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "time": "12:00",
+    "must": true,
+    "detail": "run-easy-6"
+   },
+   {
+    "id": "2026-12-18-gym",
+    "cat": "gym",
+    "title": "헬스 — 상체 회복·기록 측정",
+    "time": "14:00",
+    "end": "16:00",
+    "must": true,
+    "detail": "gym-recovery-A"
+   },
+   {
+    "id": "2026-12-18-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2026-12-19": [
+   {
+    "id": "2026-12-19-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s1-theory-2"
+   },
+   {
+    "id": "2026-12-19-life",
+    "cat": "life",
+    "title": "인천 데이트",
+    "must": false
+   }
+  ],
+  "2026-12-20": [
+   {
+    "id": "2026-12-20-run",
+    "cat": "run",
+    "title": "이지 10km",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-easy-10"
+   },
+   {
+    "id": "2026-12-20-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2026-12-21": [
+   {
+    "id": "2026-12-21-life",
+    "cat": "life",
+    "title": "놀이공원 데이트",
+    "must": false
+   }
+  ],
+  "2026-12-22": [
+   {
+    "id": "2026-12-22-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-s1-past-1"
+   },
+   {
+    "id": "2026-12-22-run",
+    "cat": "run",
+    "title": "이지 6km + 스트라이드",
+    "time": "12:00",
+    "must": false,
+    "detail": "run-easy-6-strides"
+   },
+   {
+    "id": "2026-12-22-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "14:00",
+    "end": "15:00",
+    "must": true,
+    "detail": "gym-upper-A"
+   },
+   {
+    "id": "2026-12-22-life",
+    "cat": "life",
+    "title": "진우형 약속",
+    "must": false
+   }
+  ],
+  "2026-12-23": [
+   {
+    "id": "2026-12-23-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s2-theory-1"
+   },
+   {
+    "id": "2026-12-23-run",
+    "cat": "run",
+    "title": "크루 — 언덕 6×60초",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-hill-6x60"
+   }
+  ],
+  "2026-12-24": [
+   {
+    "id": "2026-12-24-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s2-theory-2"
+   },
+   {
+    "id": "2026-12-24-run",
+    "cat": "run",
+    "title": "이지 5km",
+    "time": "12:00",
+    "must": false,
+    "detail": "run-easy-5"
+   },
+   {
+    "id": "2026-12-24-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "time": "14:00",
+    "end": "14:30",
+    "must": false,
+    "detail": "gym-bw-R-base"
+   }
+  ],
+  "2026-12-25": [
+   {
+    "id": "2026-12-25-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "14:00",
+    "end": "15:00",
+    "must": false,
+    "detail": "gym-lower-L-base",
+    "tentative": true
+   },
+   {
+    "id": "2026-12-25-life-2",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   },
+   {
+    "id": "2026-12-25-life",
+    "cat": "life",
+    "title": "성탄절",
+    "must": false,
+    "tentative": true
+   }
+  ],
+  "2026-12-26": [
+   {
+    "id": "2026-12-26-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s2-past-1"
+   },
+   {
+    "id": "2026-12-26-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2026-12-27": [
+   {
+    "id": "2026-12-27-run",
+    "cat": "run",
+    "title": "롱런 14km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-14"
+   },
+   {
+    "id": "2026-12-27-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2026-12-28": [
+   {
+    "id": "2026-12-28-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-s6-theory-1"
+   },
+   {
+    "id": "2026-12-28-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "14:00",
+    "end": "15:00",
+    "must": true,
+    "detail": "gym-upper-A"
+   }
+  ],
+  "2026-12-29": [
+   {
+    "id": "2026-12-29-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s6-theory-2"
+   },
+   {
+    "id": "2026-12-29-run",
+    "cat": "run",
+    "title": "이지 7km + 스트라이드",
+    "time": "12:00",
+    "must": false,
+    "detail": "run-easy-7-strides"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "id": "2026-12-30-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s6-past-1"
+   },
+   {
+    "id": "2026-12-30-run",
+    "cat": "run",
+    "title": "크루 — 언덕 8×60초",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-hill-8x60"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "id": "2026-12-31-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s3-theory-1"
+   },
+   {
+    "id": "2026-12-31-run",
+    "cat": "run",
+    "title": "이지 5km",
+    "time": "12:00",
+    "must": false,
+    "detail": "run-easy-5"
+   },
+   {
+    "id": "2026-12-31-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "time": "14:00",
+    "end": "14:30",
+    "must": false,
+    "detail": "gym-bw-R-base"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "id": "2027-01-01-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "14:00",
+    "end": "15:00",
+    "must": false,
+    "detail": "gym-lower-L-base",
+    "tentative": true
+   },
+   {
+    "id": "2027-01-01-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-01-02": [
+   {
+    "id": "2027-01-02-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-s3-theory-2"
+   },
+   {
+    "id": "2027-01-02-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "id": "2027-01-03-run",
+    "cat": "run",
+    "title": "롱런 16km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-16"
+   },
+   {
+    "id": "2027-01-03-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-01-04": [
+   {
+    "id": "2027-01-04-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s3s5-am"
+   },
+   {
+    "id": "2027-01-04-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-01-04-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-s3s5-pm"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "id": "2027-01-05-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s3s5-am"
+   },
+   {
+    "id": "2027-01-05-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-s3s5-pm"
+   },
+   {
+    "id": "2027-01-05-run",
+    "cat": "run",
+    "title": "이지 7km + 스트라이드",
+    "must": false,
+    "detail": "run-easy-7-strides"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "id": "2027-01-06-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s3s5-am"
+   },
+   {
+    "id": "2027-01-06-run",
+    "cat": "run",
+    "title": "크루 — 언덕 10×60초",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-hill-10x60"
+   }
+  ],
+  "2027-01-07": [
+   {
+    "id": "2027-01-07-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s3s5-am"
+   },
+   {
+    "id": "2027-01-07-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-s3s5-pm"
+   },
+   {
+    "id": "2027-01-07-run",
+    "cat": "run",
+    "title": "이지 5km",
+    "must": false,
+    "detail": "run-easy-5"
+   },
+   {
+    "id": "2027-01-07-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "must": false,
+    "detail": "gym-bw-R-base",
+    "tentative": true
+   }
+  ],
+  "2027-01-08": [
+   {
+    "id": "2027-01-08-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s3s5-am"
+   },
+   {
+    "id": "2027-01-08-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-adapt"
+   },
+   {
+    "id": "2027-01-08-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-01-09": [
+   {
+    "id": "2027-01-09-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-s5-sat-1"
+   },
+   {
+    "id": "2027-01-09-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-01-10": [
+   {
+    "id": "2027-01-10-run",
+    "cat": "run",
+    "title": "롱런 18km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-18"
+   },
+   {
+    "id": "2027-01-10-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-01-11": [
+   {
+    "id": "2027-01-11-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am"
+   },
+   {
+    "id": "2027-01-11-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-01-11-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-s4-pm"
+   }
+  ],
+  "2027-01-12": [
+   {
+    "id": "2027-01-12-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am"
+   },
+   {
+    "id": "2027-01-12-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-s4-pm"
+   },
+   {
+    "id": "2027-01-12-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-01-13": [
+   {
+    "id": "2027-01-13-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am"
+   },
+   {
+    "id": "2027-01-13-run",
+    "cat": "run",
+    "title": "크루 — 언덕 6×60초",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-hill-6x60"
+   }
+  ],
+  "2027-01-14": [
+   {
+    "id": "2027-01-14-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am"
+   },
+   {
+    "id": "2027-01-14-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-s4-pm"
+   },
+   {
+    "id": "2027-01-14-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "must": false,
+    "detail": "gym-bw-R-base",
+    "tentative": true
+   }
+  ],
+  "2027-01-15": [
+   {
+    "id": "2027-01-15-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am"
+   },
+   {
+    "id": "2027-01-15-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-adapt"
+   },
+   {
+    "id": "2027-01-15-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-01-16": [
+   {
+    "id": "2027-01-16-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-s4-sat-1"
+   },
+   {
+    "id": "2027-01-16-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-01-17": [
+   {
+    "id": "2027-01-17-run",
+    "cat": "run",
+    "title": "롱런 14km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-14"
+   },
+   {
+    "id": "2027-01-17-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-01-18": [
+   {
+    "id": "2027-01-18-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am-2"
+   },
+   {
+    "id": "2027-01-18-race",
+    "cat": "race",
+    "title": "산업안전기사 필기 접수",
+    "time": "10:00",
+    "must": true,
+    "detail": "race-apply-written"
+   },
+   {
+    "id": "2027-01-18-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-01-18-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r1-pm"
+   }
+  ],
+  "2027-01-19": [
+   {
+    "id": "2027-01-19-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am-2"
+   },
+   {
+    "id": "2027-01-19-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r1-pm"
+   },
+   {
+    "id": "2027-01-19-run",
+    "cat": "run",
+    "title": "이지 6km + 스트라이드",
+    "must": false,
+    "detail": "run-easy-6-strides"
+   }
+  ],
+  "2027-01-20": [
+   {
+    "id": "2027-01-20-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am-2"
+   },
+   {
+    "id": "2027-01-20-run",
+    "cat": "run",
+    "title": "크루 — 역치 4×5분",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-4x5"
+   }
+  ],
+  "2027-01-21": [
+   {
+    "id": "2027-01-21-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am-2"
+   },
+   {
+    "id": "2027-01-21-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r1-pm"
+   },
+   {
+    "id": "2027-01-21-run",
+    "cat": "run",
+    "title": "이지 5km",
+    "must": false,
+    "detail": "run-easy-5"
+   },
+   {
+    "id": "2027-01-21-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "must": false,
+    "detail": "gym-bw-R-base"
+   }
+  ],
+  "2027-01-22": [
+   {
+    "id": "2027-01-22-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-s4-am-2"
+   },
+   {
+    "id": "2027-01-22-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-base-short"
+   },
+   {
+    "id": "2027-01-22-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-01-23": [
+   {
+    "id": "2027-01-23-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-r1-sat"
+   },
+   {
+    "id": "2027-01-23-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-01-24": [
+   {
+    "id": "2027-01-24-run",
+    "cat": "run",
+    "title": "롱런 20km (마지막 5 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-20-mp5"
+   },
+   {
+    "id": "2027-01-24-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-01-25": [
+   {
+    "id": "2027-01-25-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r1-am"
+   },
+   {
+    "id": "2027-01-25-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-01-25-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r1-pm"
+   }
+  ],
+  "2027-01-26": [
+   {
+    "id": "2027-01-26-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r1-am"
+   },
+   {
+    "id": "2027-01-26-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r1-pm"
+   },
+   {
+    "id": "2027-01-26-run",
+    "cat": "run",
+    "title": "이지 8km + 스트라이드",
+    "must": false,
+    "detail": "run-easy-8-strides"
+   }
+  ],
+  "2027-01-27": [
+   {
+    "id": "2027-01-27-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r1-am"
+   },
+   {
+    "id": "2027-01-27-run",
+    "cat": "run",
+    "title": "크루 — 역치 3×8분",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-3x8"
+   }
+  ],
+  "2027-01-28": [
+   {
+    "id": "2027-01-28-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r1-am"
+   },
+   {
+    "id": "2027-01-28-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r1-pm"
+   },
+   {
+    "id": "2027-01-28-run",
+    "cat": "run",
+    "title": "이지 5km",
+    "must": false,
+    "detail": "run-easy-5"
+   },
+   {
+    "id": "2027-01-28-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "must": false,
+    "detail": "gym-bw-R-base"
+   }
+  ],
+  "2027-01-29": [
+   {
+    "id": "2027-01-29-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r1-am"
+   },
+   {
+    "id": "2027-01-29-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-base-short"
+   },
+   {
+    "id": "2027-01-29-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-01-30": [
+   {
+    "id": "2027-01-30-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-r1-sat"
+   },
+   {
+    "id": "2027-01-30-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-01-31": [
+   {
+    "id": "2027-01-31-run",
+    "cat": "run",
+    "title": "롱런 24km (후반 8 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-24-mp8"
+   },
+   {
+    "id": "2027-01-31-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-02-01": [
+   {
+    "id": "2027-02-01-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r2-am"
+   },
+   {
+    "id": "2027-02-01-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-02-01-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r2-pm"
+   }
+  ],
+  "2027-02-02": [
+   {
+    "id": "2027-02-02-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r2-am"
+   },
+   {
+    "id": "2027-02-02-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r2-pm"
+   },
+   {
+    "id": "2027-02-02-run",
+    "cat": "run",
+    "title": "이지 8km + 스트라이드",
+    "must": false,
+    "detail": "run-easy-8-strides"
+   }
+  ],
+  "2027-02-03": [
+   {
+    "id": "2027-02-03-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r2-am"
+   },
+   {
+    "id": "2027-02-03-run",
+    "cat": "run",
+    "title": "크루 — 역치 2×12분",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-2x12"
+   }
+  ],
+  "2027-02-04": [
+   {
+    "id": "2027-02-04-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r2-am"
+   },
+   {
+    "id": "2027-02-04-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r2-pm"
+   },
+   {
+    "id": "2027-02-04-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   },
+   {
+    "id": "2027-02-04-gym",
+    "cat": "gym",
+    "title": "헬스 — 맨몸 보강",
+    "must": false,
+    "detail": "gym-bw-R-build"
+   }
+  ],
+  "2027-02-05": [
+   {
+    "id": "2027-02-05-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r2-am"
+   },
+   {
+    "id": "2027-02-05-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-build"
+   },
+   {
+    "id": "2027-02-05-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-02-06": [
+   {
+    "id": "2027-02-06-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-r2-sat"
+   },
+   {
+    "id": "2027-02-06-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-02-07": [
+   {
+    "id": "2027-02-07-run",
+    "cat": "run",
+    "title": "롱런 26km (후반 10~12 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-26-mp10"
+   },
+   {
+    "id": "2027-02-07-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-02-08": [
+   {
+    "id": "2027-02-08-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-02-08-study",
+    "cat": "study",
+    "title": "모의고사 — 3시간",
+    "must": true,
+    "detail": "study-mock-1"
+   }
+  ],
+  "2027-02-09": [
+   {
+    "id": "2027-02-09-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r3-am"
+   },
+   {
+    "id": "2027-02-09-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r3-pm"
+   },
+   {
+    "id": "2027-02-09-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-02-10": [
+   {
+    "id": "2027-02-10-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r3-am"
+   },
+   {
+    "id": "2027-02-10-run",
+    "cat": "run",
+    "title": "크루 — 역치 3×8분",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-3x8"
+   }
+  ],
+  "2027-02-11": [
+   {
+    "id": "2027-02-11-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r3-am"
+   },
+   {
+    "id": "2027-02-11-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r3-pm"
+   }
+  ],
+  "2027-02-12": [
+   {
+    "id": "2027-02-12-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r3-am"
+   },
+   {
+    "id": "2027-02-12-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-build"
+   },
+   {
+    "id": "2027-02-12-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-02-13": [
+   {
+    "id": "2027-02-13-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-r3-sat"
+   },
+   {
+    "id": "2027-02-13-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-02-14": [
+   {
+    "id": "2027-02-14-run",
+    "cat": "run",
+    "title": "롱런 18km (8 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-18-mp8"
+   },
+   {
+    "id": "2027-02-14-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-02-15": [
+   {
+    "id": "2027-02-15-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r4-am"
+   },
+   {
+    "id": "2027-02-15-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-02-15-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r4-pm"
+   }
+  ],
+  "2027-02-16": [
+   {
+    "id": "2027-02-16-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r4-am"
+   },
+   {
+    "id": "2027-02-16-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": true,
+    "detail": "study-r4-pm"
+   },
+   {
+    "id": "2027-02-16-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-02-17": [
+   {
+    "id": "2027-02-17-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r4-am"
+   },
+   {
+    "id": "2027-02-17-run",
+    "cat": "run",
+    "title": "크루 — 역치 2×12분",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-2x12"
+   }
+  ],
+  "2027-02-18": [
+   {
+    "id": "2027-02-18-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r4-am"
+   },
+   {
+    "id": "2027-02-18-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-r4-pm"
+   }
+  ],
+  "2027-02-19": [
+   {
+    "id": "2027-02-19-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-r4-last"
+   },
+   {
+    "id": "2027-02-19-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-L-build",
+    "tentative": true
+   },
+   {
+    "id": "2027-02-19-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-02-20": [
+   {
+    "id": "2027-02-20-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C",
+    "tentative": true
+   },
+   {
+    "id": "2027-02-20-race",
+    "cat": "race",
+    "title": "산업안전기사 필기",
+    "must": true,
+    "detail": "race-written",
+    "tentative": true
+   }
+  ],
+  "2027-02-21": [
+   {
+    "id": "2027-02-21-run",
+    "cat": "run",
+    "title": "롱런 28km (14 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-28-mp14"
+   },
+   {
+    "id": "2027-02-21-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-02-22": [
+   {
+    "id": "2027-02-22-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-02-22-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등 (가볍게)",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-light"
+   },
+   {
+    "id": "2027-02-22-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   }
+  ],
+  "2027-02-23": [
+   {
+    "id": "2027-02-23-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-02-23-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": true,
+    "detail": "study-p1-pm"
+   }
+  ],
+  "2027-02-24": [
+   {
+    "id": "2027-02-24-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-02-24-run",
+    "cat": "run",
+    "title": "크루 — 역치 2×8분 가볍게",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-2x8-light"
+   }
+  ],
+  "2027-02-25": [
+   {
+    "id": "2027-02-25-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-02-25-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   },
+   {
+    "id": "2027-02-25-run",
+    "cat": "run",
+    "title": "이지 6km + 스트라이드",
+    "must": false,
+    "detail": "run-easy-6-strides"
+   }
+  ],
+  "2027-02-26": [
+   {
+    "id": "2027-02-26-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-02-26-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 맨몸 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-bw"
+   },
+   {
+    "id": "2027-02-26-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-02-27": [
+   {
+    "id": "2027-02-27-study",
+    "cat": "study",
+    "title": "공부 — 1시간",
+    "time": "09:00",
+    "end": "10:00",
+    "must": false,
+    "detail": "study-p1-light"
+   },
+   {
+    "id": "2027-02-27-run",
+    "cat": "run",
+    "title": "이지 20분",
+    "must": false,
+    "detail": "run-shakeout-20"
+   },
+   {
+    "id": "2027-02-27-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔 (가볍게)",
+    "must": false,
+    "detail": "gym-upper-C-light"
+   }
+  ],
+  "2027-02-28": [
+   {
+    "id": "2027-02-28-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false,
+    "tentative": true
+   },
+   {
+    "id": "2027-02-28-race",
+    "cat": "race",
+    "title": "수원하프 (목표 1:35:30)",
+    "must": true,
+    "detail": "race-suwon-half"
+   }
+  ],
+  "2027-03-01": [
+   {
+    "id": "2027-03-01-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-p1-block"
+   },
+   {
+    "id": "2027-03-01-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등 (가볍게)",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-light"
+   }
+  ],
+  "2027-03-02": [
+   {
+    "id": "2027-03-02-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-02-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   }
+  ],
+  "2027-03-03": [
+   {
+    "id": "2027-03-03-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-03-run",
+    "cat": "run",
+    "title": "크루 — 이지 8km + 스트라이드",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-crew-easy-8"
+   }
+  ],
+  "2027-03-04": [
+   {
+    "id": "2027-03-04-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-04-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   },
+   {
+    "id": "2027-03-04-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   },
+   {
+    "id": "2027-03-04-gym",
+    "cat": "gym",
+    "title": "헬스 — 가동성·코어",
+    "must": false,
+    "detail": "gym-mobility-core"
+   }
+  ],
+  "2027-03-05": [
+   {
+    "id": "2027-03-05-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-05-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 보강 (마지막 무게)",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-L-peak"
+   },
+   {
+    "id": "2027-03-05-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-03-06": [
+   {
+    "id": "2027-03-06-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": false,
+    "detail": "study-p1-sat"
+   },
+   {
+    "id": "2027-03-06-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔 (가볍게)",
+    "must": false,
+    "detail": "gym-upper-C-light"
+   }
+  ],
+  "2027-03-07": [
+   {
+    "id": "2027-03-07-run",
+    "cat": "run",
+    "title": "롱런 18km (8 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-18-mp8"
+   },
+   {
+    "id": "2027-03-07-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-03-08": [
+   {
+    "id": "2027-03-08-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-08-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등 (가볍게)",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-light"
+   },
+   {
+    "id": "2027-03-08-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   }
+  ],
+  "2027-03-09": [
+   {
+    "id": "2027-03-09-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-09-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   },
+   {
+    "id": "2027-03-09-run",
+    "cat": "run",
+    "title": "이지 6km + 스트라이드",
+    "must": false,
+    "detail": "run-easy-6-strides"
+   }
+  ],
+  "2027-03-10": [
+   {
+    "id": "2027-03-10-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-10-run",
+    "cat": "run",
+    "title": "크루 — 역치 2×10분",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-tempo-2x10"
+   },
+   {
+    "id": "2027-03-10-race",
+    "cat": "race",
+    "title": "필기 발표 — 합격이면 졸업증명서 제출",
+    "must": true,
+    "detail": "race-result-written"
+   }
+  ],
+  "2027-03-11": [
+   {
+    "id": "2027-03-11-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-11-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p1-pm"
+   },
+   {
+    "id": "2027-03-11-gym",
+    "cat": "gym",
+    "title": "헬스 — 가동성·코어",
+    "must": false,
+    "detail": "gym-mobility-core"
+   }
+  ],
+  "2027-03-12": [
+   {
+    "id": "2027-03-12-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-p1-am"
+   },
+   {
+    "id": "2027-03-12-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 맨몸 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": true,
+    "detail": "gym-lower-bw"
+   },
+   {
+    "id": "2027-03-12-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-03-13": [
+   {
+    "id": "2027-03-13-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-p1-sat"
+   },
+   {
+    "id": "2027-03-13-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔 (가볍게)",
+    "must": false,
+    "detail": "gym-upper-C-light"
+   }
+  ],
+  "2027-03-14": [
+   {
+    "id": "2027-03-14-run",
+    "cat": "run",
+    "title": "롱런 16km (6 MP)",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-16-mp6"
+   },
+   {
+    "id": "2027-03-14-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-03-15": [
+   {
+    "id": "2027-03-15-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-15-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등 (가볍게)",
+    "time": "19:00",
+    "end": "19:45",
+    "must": false,
+    "detail": "gym-upper-A-light"
+   },
+   {
+    "id": "2027-03-15-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p2-pm"
+   }
+  ],
+  "2027-03-16": [
+   {
+    "id": "2027-03-16-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-16-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": true,
+    "detail": "study-p2-pm"
+   },
+   {
+    "id": "2027-03-16-run",
+    "cat": "run",
+    "title": "이지 5km",
+    "must": false,
+    "detail": "run-easy-5"
+   }
+  ],
+  "2027-03-17": [
+   {
+    "id": "2027-03-17-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-17-run",
+    "cat": "run",
+    "title": "크루 — 이지 3 + MP 3km + 스트라이드",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-mp-3"
+   }
+  ],
+  "2027-03-18": [
+   {
+    "id": "2027-03-18-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-18-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p2-pm"
+   },
+   {
+    "id": "2027-03-18-run",
+    "cat": "run",
+    "title": "이지 20분",
+    "must": false,
+    "detail": "run-shakeout-20"
+   }
+  ],
+  "2027-03-19": [
+   {
+    "id": "2027-03-19-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-19-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-03-20": [
+   {
+    "id": "2027-03-20-study",
+    "cat": "study",
+    "title": "공부 — 1시간",
+    "time": "09:00",
+    "end": "10:00",
+    "must": false,
+    "detail": "study-p2-light"
+   },
+   {
+    "id": "2027-03-20-run",
+    "cat": "run",
+    "title": "이지 20분 + 스트라이드 3개",
+    "must": false,
+    "detail": "run-shakeout-20-strides"
+   }
+  ],
+  "2027-03-21": [
+   {
+    "id": "2027-03-21-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false,
+    "tentative": true
+   },
+   {
+    "id": "2027-03-21-race",
+    "cat": "race",
+    "title": "동아마라톤 (목표 3:25 언더)",
+    "must": true,
+    "detail": "race-donga-full"
+   }
+  ],
+  "2027-03-22": [
+   {
+    "id": "2027-03-22-race",
+    "cat": "race",
+    "title": "산업안전기사 실기 접수",
+    "time": "10:00",
+    "must": true,
+    "detail": "race-apply-practical"
+   }
+  ],
+  "2027-03-23": [
+   {
+    "id": "2027-03-23-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-23-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p2-pm"
+   }
+  ],
+  "2027-03-24": [
+   {
+    "id": "2027-03-24-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   }
+  ],
+  "2027-03-25": [
+   {
+    "id": "2027-03-25-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-25-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p2-pm"
+   },
+   {
+    "id": "2027-03-25-run",
+    "cat": "run",
+    "title": "조깅 20분",
+    "must": false,
+    "detail": "run-jog-20"
+   },
+   {
+    "id": "2027-03-25-gym",
+    "cat": "gym",
+    "title": "헬스 — 가동성·코어",
+    "must": false,
+    "detail": "gym-mobility-core"
+   }
+  ],
+  "2027-03-26": [
+   {
+    "id": "2027-03-26-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w1-am"
+   },
+   {
+    "id": "2027-03-26-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-03-27": [
+   {
+    "id": "2027-03-27-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-p2-sat"
+   }
+  ],
+  "2027-03-28": [
+   {
+    "id": "2027-03-28-run",
+    "cat": "run",
+    "title": "조깅 30분",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-jog-30"
+   },
+   {
+    "id": "2027-03-28-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-03-29": [
+   {
+    "id": "2027-03-29-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-03-29-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-03-29-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm"
+   }
+  ],
+  "2027-03-30": [
+   {
+    "id": "2027-03-30-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-03-30-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm"
+   },
+   {
+    "id": "2027-03-30-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-03-31": [
+   {
+    "id": "2027-03-31-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-03-31-run",
+    "cat": "run",
+    "title": "크루 — 이지 6km",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-crew-easy-6"
+   }
+  ],
+  "2027-04-01": [
+   {
+    "id": "2027-04-01-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-01-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm"
+   }
+  ],
+  "2027-04-02": [
+   {
+    "id": "2027-04-02-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-02-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 맨몸 보강",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-bw"
+   },
+   {
+    "id": "2027-04-02-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-04-03": [
+   {
+    "id": "2027-04-03-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-p3-sat"
+   },
+   {
+    "id": "2027-04-03-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-04-04": [
+   {
+    "id": "2027-04-04-run",
+    "cat": "run",
+    "title": "이지 10km",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-easy-10"
+   },
+   {
+    "id": "2027-04-04-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-04-05": [
+   {
+    "id": "2027-04-05-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-05-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-04-05-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm"
+   }
+  ],
+  "2027-04-06": [
+   {
+    "id": "2027-04-06-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-06-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm"
+   },
+   {
+    "id": "2027-04-06-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-04-07": [
+   {
+    "id": "2027-04-07-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-07-run",
+    "cat": "run",
+    "title": "크루 — 이지 8km + 스트라이드 (실기 공부 우선, 빠져도 됨)",
+    "time": "19:00",
+    "end": "21:00",
+    "must": false,
+    "detail": "run-crew-easy-8"
+   },
+   {
+    "id": "2027-04-07-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm",
+    "tentative": true
+   }
+  ],
+  "2027-04-08": [
+   {
+    "id": "2027-04-08-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-08-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-p3-pm"
+   }
+  ],
+  "2027-04-09": [
+   {
+    "id": "2027-04-09-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w2-am"
+   },
+   {
+    "id": "2027-04-09-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 유지·팔",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-arm-M"
+   },
+   {
+    "id": "2027-04-09-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-04-10": [
+   {
+    "id": "2027-04-10-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-p3-sat"
+   },
+   {
+    "id": "2027-04-10-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C"
+   }
+  ],
+  "2027-04-11": [
+   {
+    "id": "2027-04-11-run",
+    "cat": "run",
+    "title": "롱런 12km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-12"
+   },
+   {
+    "id": "2027-04-11-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-04-12": [
+   {
+    "id": "2027-04-12-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-final-am"
+   },
+   {
+    "id": "2027-04-12-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short"
+   },
+   {
+    "id": "2027-04-12-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-final-pm"
+   }
+  ],
+  "2027-04-13": [
+   {
+    "id": "2027-04-13-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-final-am"
+   },
+   {
+    "id": "2027-04-13-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-final-pm"
+   },
+   {
+    "id": "2027-04-13-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-04-14": [
+   {
+    "id": "2027-04-14-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-final-am"
+   },
+   {
+    "id": "2027-04-14-run",
+    "cat": "run",
+    "title": "크루 — 이지 8km + 스트라이드 (실기 공부 우선, 빠져도 됨)",
+    "time": "19:00",
+    "end": "21:00",
+    "must": false,
+    "detail": "run-crew-easy-8"
+   },
+   {
+    "id": "2027-04-14-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-final-pm",
+    "tentative": true
+   }
+  ],
+  "2027-04-15": [
+   {
+    "id": "2027-04-15-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-final-am"
+   },
+   {
+    "id": "2027-04-15-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-final-pm"
+   }
+  ],
+  "2027-04-16": [
+   {
+    "id": "2027-04-16-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-final-am"
+   },
+   {
+    "id": "2027-04-16-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 유지·팔",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-arm-M"
+   },
+   {
+    "id": "2027-04-16-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-04-17": [
+   {
+    "id": "2027-04-17-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-final-sat"
+   },
+   {
+    "id": "2027-04-17-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C",
+    "tentative": true
+   },
+   {
+    "id": "2027-04-17-race",
+    "cat": "race",
+    "title": "실기 기간 시작 — 작업형 날 확인",
+    "must": false,
+    "detail": "race-practical",
+    "tentative": true
+   }
+  ],
+  "2027-04-18": [
+   {
+    "id": "2027-04-18-run",
+    "cat": "run",
+    "title": "롱런 14km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-14",
+    "tentative": true
+   },
+   {
+    "id": "2027-04-18-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   },
+   {
+    "id": "2027-04-18-race",
+    "cat": "race",
+    "title": "산업안전기사 실기 필답형",
+    "must": true,
+    "detail": "race-practical"
+   }
+  ],
+  "2027-04-19": [
+   {
+    "id": "2027-04-19-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short",
+    "tentative": true
+   }
+  ],
+  "2027-04-20": [
+   {
+    "id": "2027-04-20-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-20-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-w3-pm"
+   },
+   {
+    "id": "2027-04-20-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-04-21": [
+   {
+    "id": "2027-04-21-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-21-run",
+    "cat": "run",
+    "title": "크루 — 이지 8km + 스트라이드",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-crew-easy-8"
+   }
+  ],
+  "2027-04-22": [
+   {
+    "id": "2027-04-22-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-22-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-w3-pm"
+   }
+  ],
+  "2027-04-23": [
+   {
+    "id": "2027-04-23-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-23-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 유지·팔",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-arm-M",
+    "tentative": true
+   },
+   {
+    "id": "2027-04-23-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-04-24": [
+   {
+    "id": "2027-04-24-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-w3-sat"
+   },
+   {
+    "id": "2027-04-24-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C",
+    "tentative": true
+   }
+  ],
+  "2027-04-25": [
+   {
+    "id": "2027-04-25-run",
+    "cat": "run",
+    "title": "롱런 12km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-12",
+    "tentative": true
+   },
+   {
+    "id": "2027-04-25-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-04-26": [
+   {
+    "id": "2027-04-26-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-26-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short",
+    "tentative": true
+   },
+   {
+    "id": "2027-04-26-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-w3-pm"
+   }
+  ],
+  "2027-04-27": [
+   {
+    "id": "2027-04-27-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-27-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-w3-pm"
+   },
+   {
+    "id": "2027-04-27-run",
+    "cat": "run",
+    "title": "이지 6km",
+    "must": false,
+    "detail": "run-easy-6"
+   }
+  ],
+  "2027-04-28": [
+   {
+    "id": "2027-04-28-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-28-run",
+    "cat": "run",
+    "title": "크루 — 이지 8km + 스트라이드",
+    "time": "19:00",
+    "end": "21:00",
+    "must": true,
+    "detail": "run-crew-easy-8"
+   }
+  ],
+  "2027-04-29": [
+   {
+    "id": "2027-04-29-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-29-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-w3-pm"
+   }
+  ],
+  "2027-04-30": [
+   {
+    "id": "2027-04-30-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-04-30-gym",
+    "cat": "gym",
+    "title": "헬스 — 하체 유지·팔",
+    "time": "18:40",
+    "end": "19:30",
+    "must": false,
+    "detail": "gym-lower-arm-M",
+    "tentative": true
+   },
+   {
+    "id": "2027-04-30-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "20:00",
+    "must": false
+   }
+  ],
+  "2027-05-01": [
+   {
+    "id": "2027-05-01-study",
+    "cat": "study",
+    "title": "공부 — 3시간",
+    "time": "09:00",
+    "end": "12:00",
+    "must": true,
+    "detail": "study-w3-sat"
+   },
+   {
+    "id": "2027-05-01-gym",
+    "cat": "gym",
+    "title": "헬스 — 어깨·팔",
+    "must": false,
+    "detail": "gym-upper-C",
+    "tentative": true
+   }
+  ],
+  "2027-05-02": [
+   {
+    "id": "2027-05-02-run",
+    "cat": "run",
+    "title": "롱런 12km 이지",
+    "time": "07:30",
+    "must": true,
+    "detail": "run-long-12",
+    "tentative": true
+   },
+   {
+    "id": "2027-05-02-life",
+    "cat": "life",
+    "title": "교회",
+    "time": "12:00",
+    "end": "19:00",
+    "must": false
+   }
+  ],
+  "2027-05-03": [
+   {
+    "id": "2027-05-03-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-05-03-gym",
+    "cat": "gym",
+    "title": "헬스 — 가슴·등",
+    "time": "19:00",
+    "end": "19:45",
+    "must": true,
+    "detail": "gym-upper-A-short",
+    "tentative": true
+   },
+   {
+    "id": "2027-05-03-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": false,
+    "detail": "study-w3-pm"
+   }
+  ],
+  "2027-05-04": [
+   {
+    "id": "2027-05-04-study",
+    "cat": "study",
+    "title": "공부 — 아침 1시간",
+    "time": "06:40",
+    "end": "07:40",
+    "must": false,
+    "detail": "study-w3-am"
+   },
+   {
+    "id": "2027-05-04-study-2",
+    "cat": "study",
+    "title": "공부 — 저녁 1시간",
+    "time": "20:30",
+    "end": "21:30",
+    "must": true,
+    "detail": "study-w3-pm"
+   },
+   {
+    "id": "2027-05-04-race",
+    "cat": "race",
+    "title": "실기 기간 끝",
+    "must": false,
+    "detail": "race-practical"
+   }
+  ]
+ }
+}
